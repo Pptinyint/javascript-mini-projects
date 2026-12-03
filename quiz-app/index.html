@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App | JavaScript Mini Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>JavaScript Quiz</h1>
+    <p class="subtitle">Test your JavaScript basics. 5 questions, 4 options each.</p>
+
+    <!-- Quiz screen -->
+    <div id="quizBox">
+      <div class="progress">
+        <span id="progressText">Question 1 of 5</span>
+        <div class="bar"><div class="fill" id="progressFill"></div></div>
+      </div>
+      <h2 id="questionText"></h2>
+      <!-- Option buttons are added here by JavaScript -->
+      <div id="optionsBox" class="options"></div>
+      <button id="nextBtn" class="btn gold" type="button" disabled>Next</button>
+    </div>
+
+    <!-- Result screen, hidden until the quiz ends -->
+    <div id="resultBox" class="result" hidden>
+      <div class="score" id="scoreText"></div>
+      <p id="messageText"></p>
+      <button id="restartBtn" class="btn navy" type="button">Play Again</button>
+    </div>
+
+    <a class="back" href="../">Back to all projects</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

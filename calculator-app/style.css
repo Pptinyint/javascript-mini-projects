@@ -1,0 +1,96 @@
+/* Calculator styles. Brand colours: dark navy #103454 and gold #E9AF20. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f5f8;
+  color: #103454;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(16, 52, 84, 0.12);
+  padding: 28px 24px;
+  width: 100%;
+  max-width: 360px;
+}
+
+h1 {
+  font-size: 28px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #5a6b7a;
+  text-align: center;
+  margin: 8px 0 20px;
+}
+
+.display {
+  background: #103454;
+  color: #ffffff;
+  font-size: 36px;
+  text-align: right;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.key {
+  border: none;
+  border-radius: 10px;
+  background: #f2f5f8;
+  color: #103454;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 16px 0;
+  cursor: pointer;
+}
+
+.key:hover {
+  background: #e2e9ef;
+}
+
+.key.op {
+  background: #E9AF20;
+}
+
+.key.clear {
+  background: #c0392b;
+  color: #ffffff;
+}
+
+.key.equals {
+  background: #103454;
+  color: #ffffff;
+}
+
+.key.wide {
+  grid-column: span 2;
+}
+
+.back {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #103454;
+  font-size: 14px;
+}

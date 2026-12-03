@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock and Stopwatch | JavaScript Mini Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Clock and Stopwatch</h1>
+
+    <!-- Live digital clock -->
+    <section class="panel">
+      <h2>Digital Clock</h2>
+      <div class="clock" id="clock">00:00:00</div>
+      <p class="date" id="dateText"></p>
+    </section>
+
+    <!-- Stopwatch -->
+    <section class="panel">
+      <h2>Stopwatch</h2>
+      <div class="clock small" id="stopwatch">00:00.00</div>
+      <div class="buttons">
+        <button id="startBtn" class="btn gold" type="button">Start</button>
+        <button id="lapBtn" class="btn navy" type="button">Lap</button>
+        <button id="resetBtn" class="btn navy" type="button">Reset</button>
+      </div>
+      <!-- Lap times are added here by JavaScript -->
+      <ol id="lapList" class="laps"></ol>
+    </section>
+
+    <a class="back" href="../">Back to all projects</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+/* Quiz App styles. Brand colours: dark navy #103454 and gold #E9AF20. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f5f8;
+  color: #103454;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(16, 52, 84, 0.12);
+  padding: 28px 24px;
+  width: 100%;
+  max-width: 520px;
+}
+
+h1 {
+  font-size: 28px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #5a6b7a;
+  text-align: center;
+  margin: 8px 0 20px;
+}
+
+.progress {
+  margin-bottom: 16px;
+  color: #5a6b7a;
+  font-size: 14px;
+}
+
+.bar {
+  background: #e2e9ef;
+  border-radius: 999px;
+  height: 8px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.fill {
+  background: #E9AF20;
+  height: 100%;
+  width: 0;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.option {
+  text-align: left;
+  border: 2px solid #d7dee5;
+  background: #ffffff;
+  color: #103454;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: #E9AF20;
+}
+
+.option.selected {
+  border-color: #103454;
+  background: #eef3f7;
+}
+
+.option.correct {
+  border-color: #1a7a3a;
+  background: #e6f4ea;
+}
+
+.option.wrong {
+  border-color: #c0392b;
+  background: #fdecea;
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn.gold {
+  background: #E9AF20;
+  color: #103454;
+}
+
+.btn.navy {
+  background: #103454;
+  color: #ffffff;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.result {
+  text-align: center;
+}
+
+.score {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.result p {
+  color: #5a6b7a;
+  margin-bottom: 20px;
+}
+
+.back {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #103454;
+  font-size: 14px;
+}

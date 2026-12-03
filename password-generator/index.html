@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator | JavaScript Mini Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Password Generator</h1>
+    <p class="subtitle">Make a strong random password in one click.</p>
+
+    <!-- The generated password and the copy button -->
+    <div class="output-row">
+      <input id="passwordOut" type="text" readonly value="Click Generate">
+      <button id="copyBtn" class="btn navy" type="button">Copy</button>
+    </div>
+    <p id="copyMsg" class="copy-msg"></p>
+
+    <!-- Length slider -->
+    <label class="row" for="lengthRange">
+      <span>Length: <strong id="lengthText">12</strong></span>
+      <input id="lengthRange" type="range" min="4" max="32" value="12">
+    </label>
+
+    <!-- Character type choices -->
+    <label class="check"><input id="upperBox" type="checkbox" checked> Uppercase letters (A-Z)</label>
+    <label class="check"><input id="lowerBox" type="checkbox" checked> Lowercase letters (a-z)</label>
+    <label class="check"><input id="numberBox" type="checkbox" checked> Numbers (0-9)</label>
+    <label class="check"><input id="symbolBox" type="checkbox" checked> Symbols (!@#$...)</label>
+
+    <p id="warnMsg" class="warn" hidden>Please tick at least one character type.</p>
+
+    <button id="generateBtn" class="btn gold big" type="button">Generate Password</button>
+
+    <a class="back" href="../">Back to all projects</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

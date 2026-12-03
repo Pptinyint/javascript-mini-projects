@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator | JavaScript Mini Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Calculator</h1>
+    <p class="subtitle">Simple calculator for basic maths.</p>
+
+    <!-- The screen shows the number or the answer -->
+    <div class="display" id="display">0</div>
+
+    <div class="keys">
+      <button class="key clear" data-action="clear" type="button">C</button>
+      <button class="key" data-action="back" type="button">DEL</button>
+      <button class="key op" data-action="operator" data-value="%" type="button">%</button>
+      <button class="key op" data-action="operator" data-value="/" type="button">/</button>
+
+      <button class="key" data-action="digit" data-value="7" type="button">7</button>
+      <button class="key" data-action="digit" data-value="8" type="button">8</button>
+      <button class="key" data-action="digit" data-value="9" type="button">9</button>
+      <button class="key op" data-action="operator" data-value="*" type="button">x</button>
+
+      <button class="key" data-action="digit" data-value="4" type="button">4</button>
+      <button class="key" data-action="digit" data-value="5" type="button">5</button>
+      <button class="key" data-action="digit" data-value="6" type="button">6</button>
+      <button class="key op" data-action="operator" data-value="-" type="button">-</button>
+
+      <button class="key" data-action="digit" data-value="1" type="button">1</button>
+      <button class="key" data-action="digit" data-value="2" type="button">2</button>
+      <button class="key" data-action="digit" data-value="3" type="button">3</button>
+      <button class="key op" data-action="operator" data-value="+" type="button">+</button>
+
+      <button class="key wide" data-action="digit" data-value="0" type="button">0</button>
+      <button class="key" data-action="dot" type="button">.</button>
+      <button class="key equals" data-action="equals" type="button">=</button>
+    </div>
+
+    <a class="back" href="../">Back to all projects</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

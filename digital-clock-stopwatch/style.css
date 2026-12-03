@@ -1,0 +1,112 @@
+/* Clock and Stopwatch styles. Brand colours: dark navy #103454 and gold #E9AF20. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f5f8;
+  color: #103454;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(16, 52, 84, 0.12);
+  padding: 28px 24px;
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.panel {
+  background: #f2f5f8;
+  border-radius: 14px;
+  padding: 20px 16px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 18px;
+  color: #5a6b7a;
+  margin-bottom: 10px;
+}
+
+.clock {
+  font-size: 48px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #103454;
+}
+
+.clock.small {
+  font-size: 40px;
+}
+
+.date {
+  color: #5a6b7a;
+  margin-top: 6px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 22px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #103454;
+  color: #ffffff;
+}
+
+.btn.gold {
+  background: #E9AF20;
+  color: #103454;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.laps {
+  list-style: none;
+  margin-top: 16px;
+  text-align: left;
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+.laps li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e2e9ef;
+  padding: 8px 4px;
+  font-size: 15px;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 8px;
+  color: #103454;
+  font-size: 14px;
+}

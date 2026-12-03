@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List App | JavaScript Mini Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>My Todo List</h1>
+    <p class="subtitle">Add a task, tick it done, and it stays saved even after refresh.</p>
+
+    <!-- Add a new task -->
+    <form id="todoForm" class="add-row">
+      <input id="todoInput" type="text" placeholder="Write a new task..." maxlength="120" autocomplete="off">
+      <button class="btn gold" type="submit">+ Add</button>
+    </form>
+
+    <!-- Filter buttons -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all" type="button">All</button>
+      <button class="filter-btn" data-filter="active" type="button">Active</button>
+      <button class="filter-btn" data-filter="completed" type="button">Completed</button>
+    </div>
+
+    <!-- Task list is filled by JavaScript -->
+    <ul id="todoList" class="todo-list"></ul>
+
+    <!-- Empty message, shown only when there is nothing to show -->
+    <p id="emptyMsg" class="empty">No tasks yet. Add your first task above.</p>
+
+    <div class="footer">
+      <span id="countText">0 tasks left</span>
+      <button id="clearBtn" class="btn small" type="button">Clear completed</button>
+    </div>
+
+    <a class="back" href="../">Back to all projects</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

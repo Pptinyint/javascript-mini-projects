@@ -1,0 +1,132 @@
+/* Password Generator styles. Brand colours: dark navy #103454 and gold #E9AF20. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f5f8;
+  color: #103454;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(16, 52, 84, 0.12);
+  padding: 28px 24px;
+  width: 100%;
+  max-width: 460px;
+}
+
+h1 {
+  font-size: 28px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #5a6b7a;
+  text-align: center;
+  margin: 8px 0 20px;
+}
+
+.output-row {
+  display: flex;
+  gap: 8px;
+}
+
+.output-row input {
+  flex: 1;
+  border: 2px solid #d7dee5;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+  color: #103454;
+  background: #f2f5f8;
+  min-width: 0;
+}
+
+.copy-msg {
+  min-height: 20px;
+  color: #1a7a3a;
+  font-size: 14px;
+  margin: 6px 0 12px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.row input[type="range"] {
+  flex: 1;
+  accent-color: #E9AF20;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.check input {
+  width: 20px;
+  height: 20px;
+  accent-color: #E9AF20;
+  cursor: pointer;
+}
+
+.warn {
+  color: #c0392b;
+  font-size: 14px;
+  margin: 4px 0 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn.navy {
+  background: #103454;
+  color: #ffffff;
+}
+
+.btn.gold {
+  background: #E9AF20;
+  color: #103454;
+}
+
+.btn.big {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.back {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #103454;
+  font-size: 14px;
+}
