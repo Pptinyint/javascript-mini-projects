@@ -152,6 +152,66 @@ li.done .task-text {
   background: #fdecea;
 }
 
+/* Edit mode: the input and the Save / Cancel buttons */
+.edit-btn {
+  border: 2px solid #103454;
+  background: #ffffff;
+  color: #103454;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.edit-btn:hover {
+  background: #103454;
+  color: #ffffff;
+}
+
+.edit-input {
+  flex: 1;
+  border: 2px solid #E9AF20;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 16px;
+  color: #103454;
+}
+
+.edit-input:focus {
+  outline: none;
+}
+
+.save-btn {
+  border: none;
+  background: #E9AF20;
+  color: #103454;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.cancel-btn {
+  border: 2px solid #103454;
+  background: #ffffff;
+  color: #103454;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.save-btn:hover,
+.cancel-btn:hover {
+  opacity: 0.85;
+}
+
 .empty {
   text-align: center;
   color: #8a97a3;

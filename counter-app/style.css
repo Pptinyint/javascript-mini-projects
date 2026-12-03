@@ -77,6 +77,16 @@ h1 {
   opacity: 0.85;
 }
 
+/* Disabled button (minus at 0) looks faded and cannot be clicked */
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+  opacity: 0.4;
+}
+
 .hint {
   color: #5a6b7a;
   font-size: 14px;

@@ -13,14 +13,14 @@ let count = 0;
 // Show the current number on the screen
 function showCount() {
   countText.textContent = count;
-  // Gold colour for plus, red for minus, navy for zero
+  // Gold colour for plus, navy for zero
   if (count > 0) {
     countText.style.color = "#1a7a3a";
-  } else if (count < 0) {
-    countText.style.color = "#c0392b";
   } else {
     countText.style.color = "#103454";
   }
+  // Minus is disabled at 0, the counter never goes below 0
+  minusBtn.disabled = count === 0;
 }
 
 // Button clicks
@@ -30,8 +30,10 @@ plusBtn.addEventListener("click", function () {
 });
 
 minusBtn.addEventListener("click", function () {
-  count = count - 1;
-  showCount();
+  if (count > 0) {
+    count = count - 1;
+    showCount();
+  }
 });
 
 resetBtn.addEventListener("click", function () {
@@ -39,15 +41,17 @@ resetBtn.addEventListener("click", function () {
   showCount();
 });
 
-// Keyboard support: + key adds, - key subtracts
+// Keyboard support: + key adds, - key subtracts (never below 0)
 document.addEventListener("keydown", function (event) {
   if (event.key === "+") {
     count = count + 1;
     showCount();
   }
   if (event.key === "-") {
-    count = count - 1;
-    showCount();
+    if (count > 0) {
+      count = count - 1;
+      showCount();
+    }
   }
 });
 

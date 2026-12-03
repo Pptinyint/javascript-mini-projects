@@ -20,6 +20,9 @@ let todos = loadTodos();
 // Which filter is active now: "all", "active" or "completed"
 let filter = "all";
 
+// Which task is being edited now (its id), or null when no task is edited
+let editingId = null;
+
 // Read tasks from localStorage
 function loadTodos() {
   try {
@@ -68,6 +71,62 @@ function showTodos() {
       li.className = "done";
     }
 
+    // Edit mode: this task shows an input with Save and Cancel
+    if (todo.id === editingId) {
+      const editInput = document.createElement("input");
+      editInput.type = "text";
+      editInput.className = "edit-input";
+      editInput.value = todo.text;
+      editInput.maxLength = 120;
+
+      // Save the edited text
+      function saveEdit() {
+        const newText = editInput.value.trim();
+        if (newText !== "") {
+          todo.text = newText;
+          saveTodos(); // Edited text is saved, so it stays after refresh
+        }
+        editingId = null;
+        showTodos();
+      }
+
+      // Cancel: close edit mode without saving
+      function cancelEdit() {
+        editingId = null;
+        showTodos();
+      }
+
+      const saveBtn = document.createElement("button");
+      saveBtn.className = "save-btn";
+      saveBtn.type = "button";
+      saveBtn.textContent = "Save";
+      saveBtn.addEventListener("click", saveEdit);
+
+      const cancelBtn = document.createElement("button");
+      cancelBtn.className = "cancel-btn";
+      cancelBtn.type = "button";
+      cancelBtn.textContent = "Cancel";
+      cancelBtn.addEventListener("click", cancelEdit);
+
+      // Enter saves, Escape cancels
+      editInput.addEventListener("keydown", function (event) {
+        if (event.key === "Enter") {
+          saveEdit();
+        }
+        if (event.key === "Escape") {
+          cancelEdit();
+        }
+      });
+
+      li.appendChild(editInput);
+      li.appendChild(saveBtn);
+      li.appendChild(cancelBtn);
+      todoList.appendChild(li);
+      editInput.focus();
+      editInput.select();
+      return;
+    }
+
     const check = document.createElement("input");
     check.type = "checkbox";
     check.checked = todo.done;
@@ -82,6 +141,17 @@ function showTodos() {
     const text = document.createElement("span");
     text.className = "task-text";
     text.textContent = todo.text;
+
+    const editBtn = document.createElement("button");
+    editBtn.className = "edit-btn";
+    editBtn.type = "button";
+    editBtn.textContent = "Edit";
+    editBtn.setAttribute("aria-label", "Edit task");
+    // Edit button opens edit mode for this task
+    editBtn.addEventListener("click", function () {
+      editingId = todo.id;
+      showTodos();
+    });
 
     const delBtn = document.createElement("button");
     delBtn.className = "delete-btn";
@@ -99,6 +169,7 @@ function showTodos() {
 
     li.appendChild(check);
     li.appendChild(text);
+    li.appendChild(editBtn);
     li.appendChild(delBtn);
     todoList.appendChild(li);
   });
